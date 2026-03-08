@@ -123,10 +123,7 @@ nav {
   max-width: 1080px;
   margin: 0 auto;
   padding: 80px 24px 72px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: center;
+  text-align: center;
 }
 
 .badge {
@@ -173,14 +170,16 @@ nav {
   color: var(--stone-mid);
   line-height: 1.7;
   margin-bottom: 36px;
-  max-width: 480px;
-  width: 100%;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .hero-cta {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .btn-primary {
@@ -213,23 +212,6 @@ nav {
 }
 .btn-outline:hover { background: var(--teal-light); transform: translateY(-1px); }
 
-/* Hero illustration panel */
-.hero-visual {
-  background: var(--teal-light);
-  border-radius: 16px;
-  padding: 40px 32px;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero-visual::before {
-  content: '';
-  position: absolute;
-  top: -40px; right: -40px;
-  width: 160px; height: 160px;
-  border-radius: 50%;
-  background: rgba(13,122,110,0.08);
-}
 
 .stat-grid {
   display: grid;
@@ -531,12 +513,8 @@ footer {
 /* Mobile: ≤ 640px */
 @media (max-width: 640px) {
   .hero {
-    grid-template-columns: 1fr;
     padding: 40px 20px 48px;
-    gap: 32px;
   }
-  .hero-visual     { order: -1; padding: 28px 20px; }
-  .hero-sub        { max-width: 100%; }
   .stat-grid       { grid-template-columns: 1fr 1fr; }
   .pillars-grid    { grid-template-columns: 1fr; }
   .context-grid    { grid-template-columns: 1fr; gap: 32px; }
